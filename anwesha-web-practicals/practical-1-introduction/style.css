@@ -1,0 +1,14 @@
+/* Dark theme */
+html { scroll-behavior: smooth; }
+body { margin: 0 auto; font-family: "Segoe UI", Arial, sans-serif; line-height: 1.6; background: #121418; color: #e8e6e3; animation: fadeIn 1s ease; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+h1, h2 { font-family: Georgia, serif; color: #ffb454; }
+a { color: #ffb454; }
+button { padding: 10px 20px; margin: 4px; border: 0; border-radius: 6px; background: #ffb454; color: #1b1e25; cursor: pointer; }
+input, select { padding: 9px; border: 1px solid #4a505c; border-radius: 6px; }
+button, .box { transition: transform 0.3s; }
+button:hover, .box:hover { transform: scale(1.05); }
+body { max-width: 700px; padding: 20px; text-align: center; } ul, ol { width: fit-content; margin-inline: auto; text-align: left; } img { border-radius: 50%; border: 4px solid #ffb454; }
+:root { color-scheme: dark; }
+button { color: #121418; }
+input, select { background: #262a33; color: #e8e6e3; }
